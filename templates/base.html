@@ -1,0 +1,50 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Keesha Mortgage Vault (KMV){% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/output.css' %}">
+</head>
+<body class="min-h-screen flex flex-col bg-slate-50 text-slate-900">
+
+    <!-- Header & Navigation -->
+    <header class="bg-navy text-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row justify-between items-center gap-3">
+            <a href="/" class="text-xl font-bold tracking-wide text-gold">
+                Keesha Mortgage Vault
+            </a>
+            <nav class="flex flex-wrap justify-center items-center gap-4 sm:gap-6 text-sm font-medium">
+                <a href="/" class="hover:text-gold transition">Home</a>
+                <a href="/about/" class="hover:text-gold transition">About Keesha</a>
+                <a href="/#calculator" class="hover:text-gold transition">Calculator</a>
+                <a href="/#book" class="bg-gold text-navy px-4 py-2 rounded font-semibold hover:opacity-90 transition">
+                    Book Consultation
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Global Statutory FCA Footer -->
+    <footer class="bg-navy text-slate-300 border-t-4 border-gold mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="bg-slate-900/60 border border-gold/40 p-4 rounded text-center mb-6">
+                <p class="text-sm font-semibold text-white">
+                    Your home may be repossessed if you do not keep up repayments on your mortgage.
+                </p>
+            </div>
+            <div class="flex flex-col sm:flex-row justify-between items-center text-xs text-slate-400">
+                <p>&copy; 2026 Keesha Mortgage Vault (KMV). All rights reserved.</p>
+                <p class="mt-2 sm:mt-0">Authorised and Regulated by the Financial Conduct Authority (FCA).</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
