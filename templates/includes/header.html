@@ -1,0 +1,85 @@
+<!-- Reusable Header & Responsive Navigation -->
+<header class="bg-navy text-white shadow-md sticky top-0 z-40 border-b border-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16">
+            <!-- Brand / Logo -->
+            <a href="{% url 'home' %}" class="flex items-center gap-2.5 group">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-gold text-navy font-extrabold text-sm tracking-tight shadow-sm">
+                    KMV
+                </span>
+                <span class="text-lg sm:text-xl font-bold tracking-wide text-gold group-hover:opacity-90 transition">
+                    Keesha Mortgage Vault
+                </span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-6 text-sm font-medium">
+                <a href="{% url 'home' %}"
+                   class="hover:text-gold transition {% if request.path == '/' %}text-gold font-semibold{% endif %}">
+                    Home
+                </a>
+                <a href="{% url 'mortgages:options' %}"
+                   class="hover:text-gold transition {% if request.path == '/mortgages/' %}text-gold font-semibold{% endif %}">
+                    Mortgage Options
+                </a>
+                <a href="{% url 'mortgages:calculator' %}"
+                   class="hover:text-gold transition {% if request.path == '/mortgages/calculator/' %}text-gold font-semibold{% endif %}">
+                    Affordability Calculator
+                </a>
+                <a href="{% url 'about' %}"
+                   class="hover:text-gold transition {% if request.path == '/about/' %}text-gold font-semibold{% endif %}">
+                    About Keesha
+                </a>
+                <a href="{% url 'enquiries:contact' %}"
+                   class="hover:text-gold transition {% if request.path == '/enquiries/contact/' %}text-gold font-semibold{% endif %}">
+                    Contact
+                </a>
+                <a href="{% url 'consultations:book' %}"
+                   class="bg-gold text-navy px-4 py-2 rounded font-semibold hover:opacity-90 transition shadow-sm">
+                    Book a Consultation
+                </a>
+            </nav>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button id="mobile-menu-toggle"
+                    type="button"
+                    aria-controls="mobile-menu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation menu"
+                    class="lg:hidden inline-flex items-center justify-center p-2 rounded text-gold hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-gold">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path id="menu-icon-open" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    <path id="menu-icon-close" class="hidden" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <nav id="mobile-menu" aria-label="Mobile Navigation" class="hidden lg:hidden pb-4 pt-2 border-t border-slate-700/70 space-y-2 text-sm font-medium">
+            <a href="{% url 'home' %}"
+               class="block px-3 py-2 rounded hover:bg-slate-800 hover:text-gold transition {% if request.path == '/' %}bg-slate-800 text-gold font-semibold{% endif %}">
+                Home
+            </a>
+            <a href="{% url 'mortgages:options' %}"
+               class="block px-3 py-2 rounded hover:bg-slate-800 hover:text-gold transition {% if request.path == '/mortgages/' %}bg-slate-800 text-gold font-semibold{% endif %}">
+                Mortgage Options
+            </a>
+            <a href="{% url 'mortgages:calculator' %}"
+               class="block px-3 py-2 rounded hover:bg-slate-800 hover:text-gold transition {% if request.path == '/mortgages/calculator/' %}bg-slate-800 text-gold font-semibold{% endif %}">
+                Affordability Calculator
+            </a>
+            <a href="{% url 'about' %}"
+               class="block px-3 py-2 rounded hover:bg-slate-800 hover:text-gold transition {% if request.path == '/about/' %}bg-slate-800 text-gold font-semibold{% endif %}">
+                About Keesha
+            </a>
+            <a href="{% url 'enquiries:contact' %}"
+               class="block px-3 py-2 rounded hover:bg-slate-800 hover:text-gold transition {% if request.path == '/enquiries/contact/' %}bg-slate-800 text-gold font-semibold{% endif %}">
+                Contact
+            </a>
+            <a href="{% url 'consultations:book' %}"
+               class="block text-center bg-gold text-navy px-4 py-2.5 rounded font-semibold hover:opacity-90 transition mt-2">
+                Book a Consultation
+            </a>
+        </nav>
+    </div>
+</header>

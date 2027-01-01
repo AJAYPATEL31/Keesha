@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% block title %}Book a Consultation | Keesha Mortgage Vault{% endblock %}
+
+{% block content %}
+<section class="bg-navy text-white py-14 px-4 sm:px-6 lg:px-8 border-b-4 border-gold">
+    <div class="max-w-5xl mx-auto text-center">
+        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-3">Book a Consultation</h1>
+        <p class="text-slate-300 max-w-2xl mx-auto">
+            Schedule an in-person appointment at our Croydon office or a nationwide video/telephone consultation.
+        </p>
+    </div>
+</section>
+
+<section class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+    <div class="bg-white rounded-lg shadow-sm border border-slate-200 p-8 text-center">
+        <h2 class="text-xl font-bold text-navy mb-3">Consultation Scheduling</h2>
+        <p class="text-sm text-slate-600 mb-6">
+            Online consultation slot booking will be enabled here in the Consultations milestone. In the meantime, you can reach us via our Contact page.
+        </p>
+        <a href="{% url 'enquiries:contact' %}" class="inline-block bg-navy text-gold font-bold px-6 py-3 rounded hover:opacity-90 transition">
+            Contact Our Team
+        </a>
+    </div>
+</section>
+{% endblock %}

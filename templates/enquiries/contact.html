@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block title %}Contact Us | Keesha Mortgage Vault{% endblock %}
+
+{% block content %}
+<section class="bg-navy text-white py-14 px-4 sm:px-6 lg:px-8 border-b-4 border-gold">
+    <div class="max-w-5xl mx-auto text-center">
+        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-3">Contact Keesha Mortgage Vault</h1>
+        <p class="text-slate-300 max-w-2xl mx-auto">
+            Have a question about first-time buyer mortgages, remortgaging, or protection? Get in touch with our Croydon practice.
+        </p>
+    </div>
+</section>
+
+<section class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-lg shadow-sm border border-slate-200 p-6">
+            <h2 class="text-lg font-bold text-navy mb-2">Croydon Practice Office</h2>
+            <p class="text-sm text-slate-600 leading-relaxed">
+                Keesha Mortgage Vault<br>
+                Suite 4B, Interchange House<br>
+                81–85 Station Road<br>
+                Croydon, CR0 2RD<br>
+                United Kingdom
+            </p>
+        </div>
+        <div class="bg-white rounded-lg shadow-sm border border-slate-200 p-6">
+            <h2 class="text-lg font-bold text-navy mb-2">General Enquiries</h2>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                The online enquiry submission form will be added here in the Enquiries milestone.
+            </p>
+            <a href="{% url 'about' %}" class="text-sm font-semibold text-navy underline hover:text-gold transition">
+                View CeMAP Credentials &amp; FCA Disclosures &rarr;
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}

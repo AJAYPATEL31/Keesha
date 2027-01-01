@@ -1,0 +1,48 @@
+<!-- Global Reusable Footer with Statutory FCA Disclaimer -->
+<footer class="bg-navy text-slate-300 border-t-4 border-gold mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <!-- Statutory FCA Risk Warning -->
+        <div class="bg-slate-900/60 border border-gold/40 p-4 rounded text-center mb-8">
+            <p class="text-sm font-semibold text-white">
+                Your home may be repossessed if you do not keep up repayments on your mortgage.
+            </p>
+        </div>
+
+        <!-- Footer Columns -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-slate-700/70 text-sm">
+            <div>
+                <h3 class="text-gold font-bold text-base mb-3">Keesha Mortgage Vault</h3>
+                <p class="text-slate-300 leading-relaxed text-xs sm:text-sm">
+                    Clear, independent UK mortgage and protection advice tailored for first-time buyers, homeowners, and landlords.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="text-gold font-bold text-base mb-3">Quick Links</h3>
+                <ul class="space-y-2 text-xs sm:text-sm">
+                    <li><a href="{% url 'home' %}" class="hover:text-gold transition">Home</a></li>
+                    <li><a href="{% url 'mortgages:options' %}" class="hover:text-gold transition">Mortgage Options</a></li>
+                    <li><a href="{% url 'mortgages:calculator' %}" class="hover:text-gold transition">Affordability Calculator</a></li>
+                    <li><a href="{% url 'consultations:book' %}" class="hover:text-gold transition">Book a Consultation</a></li>
+                    <li><a href="{% url 'enquiries:contact' %}" class="hover:text-gold transition">Contact</a></li>
+                    <li><a href="{% url 'about' %}" class="hover:text-gold transition">About Keesha</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="text-gold font-bold text-base mb-3">Croydon Practice Office</h3>
+                <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                    Suite 4B, Interchange House<br>
+                    81–85 Station Road, Croydon, CR0 2RD<br>
+                    United Kingdom
+                </p>
+            </div>
+        </div>
+
+        <!-- Legal & Copyright Row -->
+        <div class="flex flex-col sm:flex-row justify-between items-center text-xs text-slate-400 pt-6 gap-2">
+            <p>&copy; 2026 Keesha Mortgage Vault (KMV). All rights reserved.</p>
+            <p>Authorised and Regulated by the Financial Conduct Authority (FCA).</p>
+        </div>
+    </div>
+</footer>
